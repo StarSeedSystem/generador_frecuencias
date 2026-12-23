@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Omnifrecuencias se ha mudado.** El repositorio oficial es **[alexbordongarrigos/omnifrecuencias](https://github.com/alexbordongarrigos/omnifrecuencias)**: ahí están el código actual y las [últimas descargas](https://github.com/alexbordongarrigos/omnifrecuencias/releases/latest). Este repositorio queda archivado y solo conserva la v2.0.0.
+
 <div align="center">
 
 <img src="public/omnifrecuencias.png" alt="Icono de Omnifrecuencias" width="112" />
